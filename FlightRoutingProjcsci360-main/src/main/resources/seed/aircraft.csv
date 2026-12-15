@@ -1,0 +1,11 @@
+make,model,engine_type,fuel_capacity_l,fuel_burn_lph,cruise_speed_kt
+Cessna,172S Skyhawk,PISTON,200,34,122
+Piper,PA-28-181 Archer,PISTON,182,38,125
+Beechcraft,G36 Bonanza,PISTON,280,57,165
+Cirrus,SR22,PISTON,348,64,180
+Pilatus,PC-12 NGX,TURBOPROP,1522,235,280
+Beechcraft,King Air 350,TURBOPROP,2040,380,300
+Cessna,Citation CJ4,JET,3290,620,430
+Airbus,A320neo,JET,23860,2700,450
+Boeing,737-800,JET,26020,3000,450
+Boeing,777-300ER,JET,181280,10500,490
